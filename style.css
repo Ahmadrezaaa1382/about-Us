@@ -1,0 +1,134 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+
+.herolay{
+    margin-top: 70px;
+    padding-top: 50px;
+}
+
+.herohi{
+    height: 70vh;
+}
+
+.cart{
+    border-radius: 10px;
+    height: 35vh;
+    background-color: lightgray;
+}
+
+.footer{
+    height: 30vh;
+}
+
+/* سوال */
+.fasele{
+    display: inline-block;
+    gap: 10px;
+}
+
+.trip{
+    height: 180vh;
+}
+
+/* خط */
+.timeline-container {
+    position: relative;
+    padding: 40px 0;
+}
+
+/* خط */
+.timeline-line {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: linear-gradient(to bottom, #007bff, #28a745, #ffc107, #dc3545);
+    transform: translateX(-50%);
+    z-index: 1;
+}
+
+/* برای باکس  */
+.timeline-item {
+    position: relative;
+    margin-bottom: 60px;
+    z-index: 2;
+}
+
+.timeline-item:nth-child(odd) .timeline-card {
+    margin-right: 0;
+    margin-left: auto;
+    max-width: 45%;
+}
+
+.timeline-item:nth-child(even) .timeline-card {
+    margin-right: auto;
+    margin-left: 0;
+    max-width: 45%;
+}
+
+.timeline-card {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    padding: 25px;
+    position: relative;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.timeline-card:hover {
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+
+.timeline-dot {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 20px;
+    height: 20px;
+    background: #007bff;
+    border: 4px solid white;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 3;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.card-title {
+    color: #333;
+    font-weight: 600;
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+.card-text {
+    color: #666;
+    line-height: 1.6;
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .timeline-line {
+        left: 30px;
+    }
+    
+    .timeline-item .timeline-card {
+        margin-left: 60px !important;
+        margin-right: 0 !important;
+        max-width: calc(100% - 80px) !important;
+    }
+    
+    .timeline-item .timeline-card::after {
+        left: -15px !important;
+        right: auto !important;
+        border-right: 15px solid white !important;
+        border-left: none !important;
+    }
+    
+    .timeline-dot {
+        left: 30px;
+    }
+}
